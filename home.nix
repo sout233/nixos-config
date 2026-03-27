@@ -19,6 +19,7 @@
     rustc cargo rustfmt
     zig zls
     gcc
+    godot godot-mono
 
     # Flake Inputs
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
